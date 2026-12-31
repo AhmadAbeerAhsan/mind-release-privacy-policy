@@ -1,1 +1,0 @@
-# mind-release-privacy-policy
